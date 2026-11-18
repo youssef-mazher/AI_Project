@@ -1,4 +1,4 @@
-import random, time
+import random, time, copy
 import GlobalConfiguration, FitnessEngine, DataModels
 
 
@@ -36,7 +36,7 @@ def create_random_individual(courses_list, rooms_list, lecturers_list, timeslots
         if lecture_halls:
             lecture_room = random.choice(lecture_halls)
         else:
-            lecture_room = all_rooms
+            lecture_room = random.choice(all_rooms)
 
         lecture_timeslot = random.choice(timeslots_list)
         doc_name = course.get('lecturer')
@@ -97,38 +97,34 @@ def tournament_selection(scored_population):
 
 
 
+def clone_individual(individual):
+    return [copy.copy(s) for s in individual]
+
+
+
 def crossover(parent1, parent2):
     if len(parent1) <= 1:
-        return parent1.copy(), parent2.copy()
+        return clone_individual(parent1), clone_individual(parent2)
     
     point = random.randint(1, len(parent1)-1)
-    child1 = parent1[:point] + parent2[point:]
-    child2 = parent2[:point] + parent1[point:]
+    child1 = clone_individual(parent1[:point] + parent2[point:])
+    child2 = clone_individual(parent2[:point] + parent1[point:])
 
     return child1, child2
 
 
 
 def mutate(individual, rooms_list, timeslots_list):
+    lecture_halls = [r for r in rooms_list if r.get('type') == "Lecture Hall"]
     for session in individual:
         if random.random() < GlobalConfiguration.MUTATION_RATE:
             if random.random() < 0.5:
-                session.room = random.choice(rooms_list)
+                if session.session_type == "Lecture" and lecture_halls:
+                    session.room = random.choice(lecture_halls)
+                else:
+                    session.room = random.choice(rooms_list)
             else:
                 session.timeslot = random.choice(timeslots_list)
-
-
-
-def get_best_individual(scored_population):
-    best_ind = scored_population[0]["individual"]
-    max_fit = scored_population[0]["fitness"]
-
-    for item in scored_population:
-        if item["fitness"] > max_fit:
-            max_fit = item["fitness"]
-            best_ind = item["individual"]
-
-    return best_ind
 
 
 
@@ -141,7 +137,7 @@ def run_pure_ga(courses_list, rooms_list, lecturers_list, timeslots_list):
 
     for generation in range(1, GlobalConfiguration.MAX_GENERATIONS + 1):
         scored_population = []
-        generation_best_fit = 0
+        generation_best_fit = -1
         best_conflicts_in_gen = 0
 
         for ind in current_population:
@@ -159,14 +155,18 @@ def run_pure_ga(courses_list, rooms_list, lecturers_list, timeslots_list):
             
             if fit > best_ever_fitness:
                 best_ever_fitness = fit
-                best_ever_individual = ind
+                best_ever_individual = clone_individual(ind)
     
         ga_fitness_history.append(generation_best_fit)
 
-        if generation_best_fit >= 1.0 and best_conflicts_in_gen == 0:
+        if best_conflicts_in_gen == 0:
             break
-
-        next_population = []
+        
+        scored_population.sort(key=lambda x: x["fitness"], reverse=True)
+        next_population = [
+            clone_individual(x["individual"])
+            for x in scored_population[:GlobalConfiguration.ELITISM_COUNT]
+        ]
         while len(next_population) < GlobalConfiguration.POPULATION_SIZE:
             p1 = tournament_selection(scored_population)
             p2 = tournament_selection(scored_population)
