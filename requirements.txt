@@ -1,0 +1,6 @@
+# Faculty Timetable Scheduler (GA & MA) - Python 3.10 or newer
+# Developed on Python 3.13, verified on Python 3.12 with streamlit 1.68, pandas 3.0, numpy 2.5, altair 6.4
+streamlit>=1.35
+pandas>=2.0
+numpy>=1.24
+altair>=5.0
