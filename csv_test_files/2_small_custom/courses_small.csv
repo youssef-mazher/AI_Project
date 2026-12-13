@@ -1,0 +1,9 @@
+Course Name,Level,Dept,Lecturers
+MATH101 - Calculus,1,General,Dr. Sara Adel
+PHYS101 - Physics,1,General,Dr. Omar Khaled
+PROG201 - Programming,2,CS,Dr. Sara Adel
+DB201 - Databases,2,IS,Dr. Omar Khaled
+NET301 - Networks,3,"CS,IS",Dr. Omar Khaled
+AI301 - Artificial Intelligence,3,CS,Dr. Sara Adel
+SE301 - Software Engineering,3,IS,Dr. Sara Adel
+SEC401 - Security,4,CS,Dr. Omar Khaled

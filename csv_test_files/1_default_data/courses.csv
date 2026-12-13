@@ -1,0 +1,43 @@
+Course Name,Level,Dept,Lecturers
+CS101 - Introduction to Computer Science,1,General,Dr. Ahmed Hassan
+CS102 - Structured Programming,1,General,Dr. Sara Mahmoud
+MA101 - Discrete Mathematics,1,General,Dr. Khaled Ibrahim
+IT101 - Digital Logic Design,1,General,Dr. Mona El-Sayed
+MA102 - Calculus I,1,General,Dr. Tarek Mansour
+IS101 - Fundamentals of Information Systems,1,General,Dr. Heba Mostafa
+CS201 - Object-Oriented Programming,2,General,Dr. Ahmed Hassan
+CS202 - Data Structures & Algorithms,2,General,Dr. Sara Mahmoud
+IT201 - Computer Organization & Architecture,2,General,Dr. Khaled Ibrahim
+IS201 - Database Management Systems,2,General,Dr. Mona El-Sayed
+CS203 - Operating Systems,2,General,Dr. Tarek Mansour
+IT202 - Computer Networks,2,General,Dr. Heba Mostafa
+CS301 - Software Engineering,3,"CS,IS,IT,AI",Dr. Ahmed Hassan
+CS302 - Web Development,3,"CS,IS,IT,AI",Dr. Sara Mahmoud
+IS301 - Systems Analysis & Design,3,"CS,IS,IT,AI",Dr. Khaled Ibrahim
+CS303 - Theory of Computation,3,CS,Dr. Mona El-Sayed
+CS304 - Compiler Design,3,CS,Dr. Tarek Mansour
+CS305 - Parallel & Distributed Computing,3,CS,Dr. Heba Mostafa
+IS302 - Enterprise Resource Planning (ERP),3,IS,Dr. Mona El-Sayed
+IS303 - Data Warehousing,3,IS,Dr. Tarek Mansour
+IS304 - Business Intelligence,3,IS,Dr. Heba Mostafa
+IT301 - Network Routing & Switching,3,IT,Dr. Mona El-Sayed
+IT302 - Wireless & Mobile Networks,3,IT,Dr. Tarek Mansour
+IT303 - Multimedia Systems,3,IT,Dr. Heba Mostafa
+AI301 - Machine Learning,3,AI,Dr. Mona El-Sayed
+AI302 - Natural Language Processing (NLP),3,AI,Dr. Tarek Mansour
+AI303 - Knowledge Representation & Reasoning,3,AI,Dr. Heba Mostafa
+CS401 - Graduation Project,4,"CS,IS,IT,AI",Dr. Ahmed Hassan
+CS402 - Cloud Computing,4,"CS,IS,IT,AI",Dr. Sara Mahmoud
+IS401 - IT Project Management,4,"CS,IS,IT,AI",Dr. Khaled Ibrahim
+CS403 - Computer Graphics,4,CS,Dr. Mona El-Sayed
+CS404 - Distributed Systems,4,CS,Dr. Tarek Mansour
+CS405 - Embedded Systems,4,CS,Dr. Heba Mostafa
+IS402 - Decision Support Systems,4,IS,Dr. Mona El-Sayed
+IS403 - Big Data Analytics,4,IS,Dr. Tarek Mansour
+IS404 - Information Systems Auditing,4,IS,Dr. Heba Mostafa
+IT401 - Internet of Things (IoT),4,IT,Dr. Mona El-Sayed
+IT402 - Digital Signal Processing,4,IT,Dr. Tarek Mansour
+IT403 - Network Administration,4,IT,Dr. Heba Mostafa
+AI401 - Deep Learning,4,AI,Dr. Mona El-Sayed
+AI402 - Computer Vision,4,AI,Dr. Tarek Mansour
+AI403 - Reinforcement Learning,4,AI,Dr. Heba Mostafa

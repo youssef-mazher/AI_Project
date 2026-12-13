@@ -1,0 +1,11 @@
+Room Name,Capacity,Type
+Amphitheater A,250,Lecture Hall
+Amphitheater B,200,Lecture Hall
+Hall C1,130,Lecture Hall
+Hall C2,90,Lecture Hall
+Programming Lab 1,40,Lab
+Programming Lab 2,40,Lab
+Networks Lab,30,Lab
+Database Lab,35,Lab
+AI Lab,30,Lab
+Hardware Lab,45,Lab

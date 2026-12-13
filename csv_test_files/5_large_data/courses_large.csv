@@ -1,0 +1,43 @@
+Course Name,Level,Dept,Lecturers
+MTH111 - Calculus 1,1,General,Dr. Hossam Fathy
+PHY111 - General Physics,1,General,Dr. Nadia Abd-Elrahman
+ENG111 - Technical Writing,1,General,Dr. Karim Salem
+PRG111 - Programming Fundamentals,1,General,Dr. Layla Mounir
+STA111 - Introduction to Statistics,1,General,Dr. Waleed Zaki
+HUM111 - Ethics in Computing,1,General,Dr. Yasmine Gaber
+MTH211 - Linear Algebra,2,General,Dr. Hossam Fathy
+PRG211 - Object Oriented Programming,2,General,Dr. Nadia Abd-Elrahman
+DSA211 - Data Structures,2,General,Dr. Karim Salem
+LOG211 - Digital Logic Design,2,General,Dr. Layla Mounir
+STA211 - Applied Statistics,2,General,Dr. Waleed Zaki
+SYS211 - Computer Organization,2,General,Dr. Yasmine Gaber
+GEN311 - Research Methods,3,"CS,IS,IT,AI",Dr. Hossam Fathy
+NET311 - Computer Networks,3,"CS,IS,IT,AI",Dr. Nadia Abd-Elrahman
+DBS311 - Database Systems,3,"CS,IS,IT,AI",Dr. Karim Salem
+CSC311 - Algorithms Analysis,3,CS,Dr. Layla Mounir
+CSC312 - Operating Systems,3,CS,Dr. Waleed Zaki
+CSC313 - Compiler Design,3,CS,Dr. Yasmine Gaber
+ISY311 - Systems Analysis and Design,3,IS,Dr. Hossam Fathy
+ISY312 - Enterprise Systems,3,IS,Dr. Nadia Abd-Elrahman
+ISY313 - Business Process Modeling,3,IS,Dr. Karim Salem
+ITN311 - Network Administration,3,IT,Dr. Layla Mounir
+ITN312 - Cloud Computing,3,IT,Dr. Waleed Zaki
+ITN313 - Web Infrastructure,3,IT,Dr. Yasmine Gaber
+AIN311 - Machine Learning,3,AI,Dr. Hossam Fathy
+AIN312 - Knowledge Representation,3,AI,Dr. Nadia Abd-Elrahman
+AIN313 - Computer Vision,3,AI,Dr. Karim Salem
+GEN411 - Graduation Project,4,"CS,IS,IT,AI",Dr. Layla Mounir
+GEN412 - Professional Ethics,4,"CS,IS,IT,AI",Dr. Waleed Zaki
+SEC411 - Information Security,4,"CS,IS,IT,AI",Dr. Yasmine Gaber
+CSC411 - Distributed Systems,4,CS,Dr. Hossam Fathy
+CSC412 - Parallel Computing,4,CS,Dr. Nadia Abd-Elrahman
+CSC413 - Computer Graphics,4,CS,Dr. Karim Salem
+ISY411 - Data Warehousing,4,IS,Dr. Layla Mounir
+ISY412 - Decision Support Systems,4,IS,Dr. Waleed Zaki
+ISY413 - IT Project Management,4,IS,Dr. Yasmine Gaber
+ITN411 - Network Security,4,IT,Dr. Hossam Fathy
+ITN412 - Internet of Things,4,IT,Dr. Nadia Abd-Elrahman
+ITN413 - DevOps Practices,4,IT,Dr. Karim Salem
+AIN411 - Deep Learning,4,AI,Dr. Layla Mounir
+AIN412 - Natural Language Processing,4,AI,Dr. Waleed Zaki
+AIN413 - Robotics and Perception,4,AI,Dr. Yasmine Gaber
